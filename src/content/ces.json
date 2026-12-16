@@ -1,0 +1,11 @@
+{
+  "title": "MycoDx at CES 2027 | Precision that reveals resilience.",
+  "description": "Explore the MycoDx AI-Driven Automated Phenotypic Drug Susceptibility Testing Platform. View our product brochure and connect with our team.",
+  "canonical": "https://mycodx.com/ces",
+  "image": "https://mycodx.com/mycodx-symbol.png",
+  "brochure": {
+    "src": "/ces/mycodx-ces-brochure.pdf",
+    "downloadName": "MycoDx-CES-2027-Brochure.pdf"
+  },
+  "video": null
+}

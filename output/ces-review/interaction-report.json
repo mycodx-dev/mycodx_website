@@ -1,0 +1,13 @@
+{
+  "initialHtmlMetadata": true,
+  "pdfHead": true,
+  "pdfNewTab": true,
+  "pdfDownloadMatchesOriginal": true,
+  "officialEmailAndPhone": {
+    "email": "mailto:info@mycodx.com",
+    "phone": "tel:+827086571848"
+  },
+  "homeLink": true,
+  "productPage": true,
+  "spaRouteAndMetadataCleanup": true
+}

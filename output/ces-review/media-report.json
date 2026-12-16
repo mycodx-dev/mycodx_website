@@ -1,0 +1,8 @@
+{
+  "soft404HidesButtons": true,
+  "serverErrorHidesButtons": true,
+  "retryRestoresButtons": true,
+  "configuredVideoNoPreload": true,
+  "configuredVideoPlaysOnClick": true,
+  "inlinePlayback": true
+}

@@ -1,0 +1,686 @@
+[
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 2095,
+    "language": "en",
+    "title": "MycoDx at CES 2027 | Precision that reveals resilience.",
+    "h1": "Precision thatreveals resilience.",
+    "canonical": "https://mycodx.com/ces",
+    "controls": [
+      {
+        "text": "MycoDx home",
+        "href": "/",
+        "width": 132,
+        "height": 44
+      },
+      {
+        "text": "Company website",
+        "href": "/",
+        "width": 132.96875,
+        "height": 44
+      },
+      {
+        "text": "Explore our resources ↓",
+        "href": "#ces-resources",
+        "width": 178.921875,
+        "height": 44
+      },
+      {
+        "text": "View Brochure",
+        "href": "/ces/mycodx-ces-brochure.pdf",
+        "width": 304,
+        "height": 48
+      },
+      {
+        "text": "Download PDF",
+        "href": "/ces/mycodx-ces-brochure.pdf",
+        "width": 304,
+        "height": 48
+      },
+      {
+        "text": "Visit MycoDx",
+        "href": "/",
+        "width": 119.8125,
+        "height": 44
+      },
+      {
+        "text": "info@mycodx.com",
+        "href": "mailto:info@mycodx.com",
+        "width": 219.828125,
+        "height": 48
+      },
+      {
+        "text": "+82-70-8657-1848",
+        "href": "tel:+827086571848",
+        "width": 128.078125,
+        "height": 44
+      },
+      {
+        "text": "MycoDx home",
+        "href": "/",
+        "width": 108,
+        "height": 44
+      },
+      {
+        "text": "mycodx.com",
+        "href": "/",
+        "width": 107.046875,
+        "height": 44
+      }
+    ],
+    "brokenImages": [],
+    "videos": 0,
+    "requests": [
+      {
+        "url": "http://127.0.0.1:5173/ces",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/@vite/client",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/ces.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/@react-refresh",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/pages/Ces.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-_TIqcEvS.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/components/common/CesMeta.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/content/ces.json?import",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/locales/en.json?import",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/hooks/useCesMedia.ts",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/styles/ces.css",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/services/cesMedia.ts",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-logo.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/inoculation.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/incubation.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/culture-plate.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-ces-brochure.pdf",
+        "method": "HEAD"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-ces-brochure.pdf",
+        "method": "HEAD"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/brochure-cover.webp",
+        "method": "GET"
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "height": 2180,
+    "language": "en",
+    "title": "MycoDx at CES 2027 | Precision that reveals resilience.",
+    "h1": "Precision thatreveals resilience.",
+    "canonical": "https://mycodx.com/ces",
+    "controls": [
+      {
+        "text": "MycoDx home",
+        "href": "/",
+        "width": 132,
+        "height": 44
+      },
+      {
+        "text": "Company website",
+        "href": "/",
+        "width": 128,
+        "height": 50.375
+      },
+      {
+        "text": "Explore our resources ↓",
+        "href": "#ces-resources",
+        "width": 178.921875,
+        "height": 44
+      },
+      {
+        "text": "View Brochure",
+        "href": "/ces/mycodx-ces-brochure.pdf",
+        "width": 234,
+        "height": 48
+      },
+      {
+        "text": "Download PDF",
+        "href": "/ces/mycodx-ces-brochure.pdf",
+        "width": 234,
+        "height": 48
+      },
+      {
+        "text": "Visit MycoDx",
+        "href": "/",
+        "width": 119.8125,
+        "height": 44
+      },
+      {
+        "text": "info@mycodx.com",
+        "href": "mailto:info@mycodx.com",
+        "width": 219.828125,
+        "height": 48
+      },
+      {
+        "text": "+82-70-8657-1848",
+        "href": "tel:+827086571848",
+        "width": 128.078125,
+        "height": 44
+      },
+      {
+        "text": "MycoDx home",
+        "href": "/",
+        "width": 108,
+        "height": 44
+      },
+      {
+        "text": "mycodx.com",
+        "href": "/",
+        "width": 107.046875,
+        "height": 44
+      }
+    ],
+    "brokenImages": [],
+    "videos": 0,
+    "requests": [
+      {
+        "url": "http://127.0.0.1:5173/ces",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/@vite/client",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/ces.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/@react-refresh",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/pages/Ces.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-_TIqcEvS.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/components/common/CesMeta.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/content/ces.json?import",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/locales/en.json?import",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/hooks/useCesMedia.ts",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/styles/ces.css",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/services/cesMedia.ts",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-logo.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/inoculation.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/incubation.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/culture-plate.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-ces-brochure.pdf",
+        "method": "HEAD"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-ces-brochure.pdf",
+        "method": "HEAD"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/brochure-cover.webp",
+        "method": "GET"
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 1393,
+    "language": "en",
+    "title": "MycoDx at CES 2027 | Precision that reveals resilience.",
+    "h1": "Precision thatreveals resilience.",
+    "canonical": "https://mycodx.com/ces",
+    "controls": [
+      {
+        "text": "MycoDx home",
+        "href": "/",
+        "width": 155,
+        "height": 44
+      },
+      {
+        "text": "Company website",
+        "href": "/",
+        "width": 148.578125,
+        "height": 44
+      },
+      {
+        "text": "Explore our resources ↓",
+        "href": "#ces-resources",
+        "width": 178.921875,
+        "height": 44
+      },
+      {
+        "text": "View Brochure",
+        "href": "/ces/mycodx-ces-brochure.pdf",
+        "width": 288.5,
+        "height": 48
+      },
+      {
+        "text": "Download PDF",
+        "href": "/ces/mycodx-ces-brochure.pdf",
+        "width": 288.5,
+        "height": 48
+      },
+      {
+        "text": "Visit MycoDx",
+        "href": "/",
+        "width": 119.8125,
+        "height": 44
+      },
+      {
+        "text": "info@mycodx.com",
+        "href": "mailto:info@mycodx.com",
+        "width": 219.828125,
+        "height": 48
+      },
+      {
+        "text": "+82-70-8657-1848",
+        "href": "tel:+827086571848",
+        "width": 128.078125,
+        "height": 44
+      },
+      {
+        "text": "MycoDx home",
+        "href": "/",
+        "width": 108,
+        "height": 44
+      },
+      {
+        "text": "mycodx.com",
+        "href": "/",
+        "width": 107.046875,
+        "height": 44
+      }
+    ],
+    "brokenImages": [],
+    "videos": 0,
+    "requests": [
+      {
+        "url": "http://127.0.0.1:5173/ces",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/@vite/client",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/ces.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/@react-refresh",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/pages/Ces.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-_TIqcEvS.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/components/common/CesMeta.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/content/ces.json?import",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/locales/en.json?import",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/hooks/useCesMedia.ts",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/styles/ces.css",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/services/cesMedia.ts",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-logo.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/inoculation.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/incubation.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/culture-plate.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-ces-brochure.pdf",
+        "method": "HEAD"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-ces-brochure.pdf",
+        "method": "HEAD"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/brochure-cover.webp",
+        "method": "GET"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 1450,
+    "language": "en",
+    "title": "MycoDx at CES 2027 | Precision that reveals resilience.",
+    "h1": "Precision thatreveals resilience.",
+    "canonical": "https://mycodx.com/ces",
+    "controls": [
+      {
+        "text": "MycoDx home",
+        "href": "/",
+        "width": 155,
+        "height": 44
+      },
+      {
+        "text": "Company website",
+        "href": "/",
+        "width": 148.578125,
+        "height": 44
+      },
+      {
+        "text": "Explore our resources ↓",
+        "href": "#ces-resources",
+        "width": 178.921875,
+        "height": 44
+      },
+      {
+        "text": "View Brochure",
+        "href": "/ces/mycodx-ces-brochure.pdf",
+        "width": 256,
+        "height": 48
+      },
+      {
+        "text": "Download PDF",
+        "href": "/ces/mycodx-ces-brochure.pdf",
+        "width": 256,
+        "height": 48
+      },
+      {
+        "text": "Visit MycoDx",
+        "href": "/",
+        "width": 119.8125,
+        "height": 44
+      },
+      {
+        "text": "info@mycodx.com",
+        "href": "mailto:info@mycodx.com",
+        "width": 247.5,
+        "height": 48
+      },
+      {
+        "text": "+82-70-8657-1848",
+        "href": "tel:+827086571848",
+        "width": 128.078125,
+        "height": 44
+      },
+      {
+        "text": "MycoDx home",
+        "href": "/",
+        "width": 108,
+        "height": 44
+      },
+      {
+        "text": "mycodx.com",
+        "href": "/",
+        "width": 107.046875,
+        "height": 44
+      }
+    ],
+    "brokenImages": [],
+    "videos": 0,
+    "requests": [
+      {
+        "url": "http://127.0.0.1:5173/ces",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/@vite/client",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/ces.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/@react-refresh",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/pages/Ces.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-_TIqcEvS.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/components/common/CesMeta.tsx",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/content/ces.json?import",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/locales/en.json?import",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/hooks/useCesMedia.ts",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/styles/ces.css",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/src/services/cesMedia.ts",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom.js?v=fc3dc28d",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-logo.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/inoculation.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/incubation.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/culture-plate.webp",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-ces-brochure.pdf",
+        "method": "HEAD"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/mycodx-ces-brochure.pdf",
+        "method": "HEAD"
+      },
+      {
+        "url": "http://127.0.0.1:5173/ces/brochure-cover.webp",
+        "method": "GET"
+      }
+    ]
+  }
+]

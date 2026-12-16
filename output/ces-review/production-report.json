@@ -1,0 +1,69 @@
+{
+  "routes": [
+    "/ces",
+    "/ces/",
+    "/ces?utm_source=qr"
+  ],
+  "staticMetadata": true,
+  "noHomeBundle": true,
+  "noAutomaticMediaDownload": true,
+  "noTestMedia": true,
+  "requests": [
+    {
+      "url": "http://127.0.0.1:4173/ces",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/ces-DCzHKhEg.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/chunk-Cyuzqnbw.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/jsx-runtime-ByebIJFG.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/en-BHdSnmYQ.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/Ces-c9xTEsGx.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/Ces-BjQAig0I.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/ces/mycodx-logo.webp",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/ces/inoculation.webp",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/ces/incubation.webp",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/ces/culture-plate.webp",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/ces/mycodx-ces-brochure.pdf",
+      "method": "HEAD"
+    },
+    {
+      "url": "http://127.0.0.1:4173/mycodx-symbol.png",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/ces/brochure-cover.webp",
+      "method": "GET"
+    }
+  ]
+}

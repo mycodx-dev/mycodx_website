@@ -22,7 +22,7 @@ export default function BackToTopButton() {
       type="button"
       className={`top-button ${isVisible ? 'is-visible' : ''}`}
       aria-label={t('home.backToTop')}
-      onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+      onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })}
     >
       <span aria-hidden="true">↑</span>
       TOP

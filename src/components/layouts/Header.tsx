@@ -37,16 +37,22 @@ export default function Header() {
     }
 
     lastScrollY.current = window.scrollY
+    let travel = 0
+    let direction = 0
 
     const updateHeaderVisibility = () => {
       const currentScrollY = window.scrollY
-      const scrollingDown = currentScrollY > lastScrollY.current
+      const delta = currentScrollY - lastScrollY.current
+      const nextDirection = Math.sign(delta)
+      if (nextDirection && nextDirection !== direction) travel = 0
+      if (nextDirection) direction = nextDirection
+      travel += delta
 
       if (currentScrollY < 32) {
         setHeaderHidden(false)
-      } else if (scrollingDown && currentScrollY > 120) {
+      } else if (travel > 12 && currentScrollY > 120) {
         setHeaderHidden(true)
-      } else if (!scrollingDown) {
+      } else if (travel < -12) {
         setHeaderHidden(false)
       }
 
@@ -95,7 +101,7 @@ export default function Header() {
 
   const returnHome = () => {
     setHeaderHidden(false)
-    window.scrollTo({ top: 0, left: 0, behavior: 'smooth' })
+    window.scrollTo({ top: 0, left: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })
   }
 
   return (

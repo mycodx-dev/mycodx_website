@@ -6,6 +6,7 @@ import { pageModules } from './pageModules'
 import PageLoadBoundary, { PageLoading } from '../components/common/PageLoadBoundary'
 
 const Admin = lazy(() => import('../pages/Admin'))
+const Ces = lazy(() => import('../pages/Ces'))
 const About = lazy(pageModules.about)
 const Product = lazy(pageModules.product)
 const ProductDetail = lazy(pageModules.productDetail)
@@ -21,6 +22,7 @@ export default function AppRoutes() {
   return (
     <PageLoadBoundary key={pathname}><Suspense fallback={<PageLoading />}>
     <Routes>
+      <Route path="/ces" element={<Ces />} />
       <Route path="/admin" element={<Suspense fallback={<p role="status">관리자 화면을 불러오는 중입니다.</p>}><Admin /></Suspense>} />
       <Route path="/" element={<Home />} />
       <Route path="/about" element={<About />} />

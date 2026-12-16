@@ -7,6 +7,7 @@ import './styles/home.css'
 import './styles/pages.css'
 import './styles/publication.css'
 import './styles/research.css'
+import './styles/home-motion.css'
 
 function App() {
   return (
