@@ -42,21 +42,24 @@ public/ces/mycodx-ces-brochure.pdf
 
 ## 홍보영상 등록·교체
 
-현재 영상은 제공되지 않아 `"video": null`입니다. 화면에는 안내만 표시하며 재생 버튼과 빈 플레이어는 표시하지 않습니다.
+제공받은 `MycoDx_Video_audio.mp4`의 웹용 최적화본을 `public/ces/mycodx-product.mp4`에 등록했습니다. 전체 길이 약 3분 5초, 1920×1080 · 30fps · H.264이며 원본 AAC 오디오를 재인코딩 없이 보존했습니다. 원본 약 259.7MB를 약 25.7MB로 압축하고 빠른 시작(fast start)을 적용했습니다. 원본 파일은 변경하지 않았습니다.
 
-1. 브라우저용 영상을 `public/ces/`에 넣습니다. 예: `public/ces/mycodx-product.mp4`.
+첫 화면에는 영상 시작 부분의 MycoDx 로고 장면을 추출한 `public/ces/video-poster.webp`(1280×720)를 표시합니다. 0초 프레임은 검은 화면이므로 로고가 보이는 1초 지점을 사용합니다. 썸네일 하단의 재생 버튼을 누르면 영상이 처음부터 재생됩니다.
+
+1. 교체할 브라우저용 영상을 `public/ces/`에 넣습니다. 현재 경로는 `public/ces/mycodx-product.mp4`입니다.
 2. `src/content/ces.json`의 `video`를 다음처럼 수정합니다.
 3. 빌드하고 재배포합니다.
 
 ```json
 "video": {
-  "src": "/ces/mycodx-product.mp4"
+  "src": "/ces/mycodx-product.mp4",
+  "poster": "/ces/video-poster.webp"
 }
 ```
 
 지원 응답 형식은 `video/mp4`, `video/webm`입니다. iOS Safari와 Android Chrome의 공통 재생을 위해 H.264 영상·AAC 오디오를 담은 MP4를 사용하고, 웹용으로 압축하며 빠른 시작(fast start)을 적용하는 것이 좋습니다. 실제 배포 파일로 두 기기의 재생을 확인해야 합니다.
 
-포스터·영문 자막·대본 파일이 준비되면 선택 항목을 추가할 수 있습니다. **실제 파일이 존재하는 항목만 추가하세요.**
+포스터는 등록되어 있습니다. 영문 자막·대본 파일이 준비되면 선택 항목을 추가할 수 있습니다. **실제 파일이 존재하는 항목만 추가하세요.**
 
 ```json
 "video": {
@@ -72,7 +75,7 @@ public/ces/mycodx-ces-brochure.pdf
 - `transcript`: 열람 가능한 대본 파일. 영상의 중요한 시각 정보도 설명하면 접근성을 높일 수 있습니다.
 - 영상 교체 시 `src`와 관련 자막·대본·포스터를 함께 갱신합니다. 숨길 때는 `video`를 `null`로 되돌립니다.
 
-페이지는 영상에 `preload="none"`, `playsInline`, 기본 재생 컨트롤을 사용합니다. 자동 재생은 하지 않습니다. 사용자가 `Play product video`를 누를 때 처음으로 `src`를 설정하고 재생을 시도합니다. 브라우저가 재생을 제한하면 기본 컨트롤로 재생할 수 있습니다. 재생 오류에는 재시도 안내를 표시합니다.
+페이지는 영상에 `preload="none"`, `playsInline`을 사용합니다. 처음에는 포스터 이미지만 표시하며 자동 재생은 하지 않습니다. 사용자가 썸네일의 `Play product video` 버튼을 누를 때 처음으로 `src`를 설정하고 기본 재생 컨트롤을 표시하며 재생을 시도합니다. 브라우저가 재생을 제한하면 기본 컨트롤로 재생할 수 있습니다. 포스터가 없는 영상은 기존 재생 버튼만 표시합니다. 재생 오류에는 재시도 안내를 표시합니다.
 
 ## 파일 누락·네트워크 실패
 
@@ -96,6 +99,7 @@ public/ces/mycodx-ces-brochure.pdf
 - 기존 홈·제품 페이지 이동, 사이트 내부 `/ces` 진입 및 복귀 시 공통 레이아웃·메타데이터 확인.
 - 파일이 없는 HTML 대체 응답, 일시적인 서버 실패와 재시도 검증.
 - 임시 영상으로 클릭 전 본문 요청 없음, 클릭 후 인라인 재생 확인. 테스트 영상은 검증 후 삭제합니다.
+- 2026-12-28 등록 영상: 배포용 빌드의 Chrome 1440·390px 화면에서 클릭 전 영상 GET 요청 없음, 클릭 후 Full HD 인라인 재생·오디오 디코딩·가로 넘침 없음 확인. 전체 파일 디코딩 검사 통과, 원본과 최적화본의 AAC 오디오 패킷 해시 일치, MP4 fast start 확인.
 - 결과·스크린샷: `output/ces-review/`.
 
 로컬 Chrome의 모바일 화면 모사를 사용했습니다. 실제 iOS Safari·Android 단말 및 운영 도메인의 배포 후 점검은 별도로 필요합니다. 특히 향후 등록하는 영상의 코덱·자막·용량은 실제 파일과 기기에서 확인해야 합니다.
@@ -118,6 +122,8 @@ public/ces/mycodx-ces-brochure.pdf
 | `vercel.json` | 고정 URL 제공 규칙 |
 | `public/sitemap.xml` | CES 주소 등록 |
 | `public/ces/mycodx-ces-brochure.pdf` | 제공된 리플렛 원본 |
+| `public/ces/mycodx-product.mp4` | 제공된 홍보영상의 Full HD 웹용 최적화본, 원본 오디오 보존 |
+| `public/ces/video-poster.webp` | 영상에서 추출한 재생 전 미리보기 이미지 |
 | `public/ces/brochure-cover.webp` | 리플렛 표지 미리보기 |
 | `public/ces/mycodx-logo.webp` | 기존 `src/assets/logo/mycodx-wordmark.png` 최적화본 |
 | `public/ces/inoculation.webp` | 기존 `public/products/automated-inoculation-preview.webp` 최적화본 |

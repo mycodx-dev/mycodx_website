@@ -47,13 +47,13 @@ export function ProductVideo({ file }: { file: CesMediaFile | null }) {
       <p>A closer look at the MycoDx platform.</p>
       <div className={`ces-video-stage${started && !failed ? ' ces-video-stage--playing' : ''}`}>
         {file && status.state === 'available' && !failed ? <>
-          <video ref={player} controls playsInline preload="none" hidden={!started}
+          <video ref={player} controls={started} playsInline preload="none" hidden={!started && !file.poster}
             poster={file.poster || undefined} aria-label="MycoDx product video"
             onError={() => setFailed(true)}>
             {file.captions && <track kind="captions" src={file.captions} srcLang="en" label="English" default />}
           </video>
-          {!started && <button className="ces-play" type="button" onClick={play}>
-            <span className="ces-play__icon"><Icon name="play" /></span><span>Play product video</span>
+          {!started && <button className={`ces-play${file.poster ? ' ces-play--preview' : ''}`} type="button" onClick={play}>
+            <span className="ces-play__control"><span className="ces-play__icon"><Icon name="play" /></span><span>Play product video</span></span>
           </button>}
         </> : <div className="ces-video-status" role="status">
           <Icon name="play" />

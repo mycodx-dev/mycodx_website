@@ -83,19 +83,24 @@
 .ces-resource--video .ces-eyebrow { color: #e8a3ab; }
 .ces-resource--video .ces-resource__format, .ces-resource--video > p { color: #b7c3d1; }
 .ces-resource--video .ces-resource__heading { margin-bottom: 20px; }
-.ces-video-stage { display: flex; flex: 1; min-height: 172px; align-items: center; justify-content: center; margin-top: 22px; border: 1px solid #3d4d61; background: #0d2036; }
+.ces-video-stage { position: relative; display: flex; flex: 1; min-height: 172px; align-items: center; justify-content: center; margin-top: 22px; border: 1px solid #3d4d61; background: #0d2036; }
 .ces-video-status { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 24px 14px; text-align: center; }
 .ces-video-status > svg { width: 28px; height: 28px; margin-bottom: 4px; color: #96a8ba; }
 .ces-video-status > span { color: #e0e6ed; font-size: 14px; font-weight: 500; }
 .ces-video-status p { color: #a8b8c8; font-size: 12px; }
 .ces-resource--video .ces-text-link { color: #fff; }
 .ces-resource--video .ces-text-link:hover { color: #ec999f; }
-.ces-video-stage video { width: 100%; max-height: 340px; background: #000; }
+.ces-video-stage video { display: block; width: 100%; max-height: 340px; aspect-ratio: 16 / 9; background: #000; }
 .ces-video-stage video[hidden] { display: none; }
 .ces-video-stage--playing { border: 0; background: #000; }
 .ces-play { display: flex; width: 100%; min-height: 172px; align-items: center; justify-content: center; flex-direction: column; gap: 14px; border: 0; background: transparent; color: #fff; font-size: 14px; }
+.ces-play__control { display: flex; align-items: center; flex-direction: column; gap: 14px; }
 .ces-play__icon { display: grid; width: 50px; height: 50px; place-items: center; border: 1px solid #8897a7; border-radius: 50%; }
 .ces-play:hover .ces-play__icon { background: #35485e; }
+.ces-play--preview { position: absolute; inset: 0; min-height: 0; padding: 16px; align-items: flex-end; justify-content: flex-start; flex-direction: row; background: linear-gradient(0deg, rgb(0 0 0 / 80%), transparent 45%); }
+.ces-play--preview .ces-play__control { flex-direction: row; gap: 10px; font-size: 13px; }
+.ces-play--preview .ces-play__icon { width: 44px; height: 44px; flex-shrink: 0; border-color: #dce3eb; background: rgb(18 38 61 / 85%); }
+.ces-play--preview:hover .ces-play__icon { background: #35485e; }
 
 .ces-connect { display: grid; margin-top: 30px; border-top: 1px solid #cfd4d9; }
 .ces-connect > section { min-width: 0; padding-block: 24px; }
