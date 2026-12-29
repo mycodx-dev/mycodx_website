@@ -16,6 +16,15 @@
 
 마이그레이션은 트랜잭션이며 재실행하면 `Already applied`로 중단됩니다. 기존 편집 내용을 덮어쓰거나 중복 생성하지 않습니다. 테이블을 삭제하거나 RLS를 끄지 마세요. 오류가 발생하면 다음 단계로 넘어가지 말고 확인합니다. SQL Editor의 쿼리 **Save**와 DB 실행 **Run**은 별개입니다.
 
+## 2026년 12월 24일 Frontiers in Microbiology 논문 추가
+
+기존 CMS가 설정된 환경에서는 아래 두 단계만 진행합니다.
+
+1. 새 배포에서 [원문 PDF](https://mycodx.com/papers/treatment-driven-fixation-ndh-xdr-tb.pdf)가 열리는지 확인합니다.
+2. Supabase SQL Editor에서 `postgres` 역할로 [논문 등록 SQL](../supabase/migrations/202612300001_ndh_xdr_tb_publication.sql)을 실행합니다. 최초 실행 결과의 `is_published`가 `true`이고 [논문 목록](https://mycodx.com/publications)에서 2026년 첫 항목의 원문이 열리는지 확인합니다.
+
+같은 제목이나 DOI가 초안 또는 공개본에 있으면 최초 등록을 중단합니다. 적용 후 다시 실행해도 관리자 수정 사항과 비공개 상태는 유지됩니다.
+
 ## 사용 방법
 
 - 논문 추가 → 발행 연도, 제목, 전체 저자, 학술지, 논문 링크를 입력합니다. MycoDx 참여 저자·권·논문 번호/페이지·DOI·설명은 선택입니다.
@@ -34,7 +43,7 @@
 
 `publications_posts`와 `publications_audit_logs`는 RLS 활성화, 직접 접근 권한 제거, 서버 전용 RPC 방식입니다. Secret Key는 서버에서만 사용합니다. 감사 이력에는 작업·관리자 UUID·버전·시각을 남기며 본문·비밀키는 기록하지 않습니다. 새 테이블 두 개를 기존 DB 백업·복구 대상에 포함하세요. 기존 `/papers` 파일은 저장소, 외부 원문은 해당 원본 저장소에서 별도로 백업합니다.
 
-`PUBLICATIONS_CMS_ENABLED`가 없거나 false면 공개 페이지는 기존 코드의 2건을 사용하고 관리자 쓰기는 비활성화됩니다. **true일 때 API/DB 오류가 발생하면 기존 논문으로 자동 복귀하지 않습니다.** 비공개 처리한 논문이 다시 공개되는 것을 막기 위해 오류·재시도를 표시합니다. true 사용 후 false로 되돌리면 옛 2건이 다시 표시될 수 있으므로 공개 여부를 확인한 뒤 전환합니다.
+`PUBLICATIONS_CMS_ENABLED`가 없거나 false면 공개 페이지는 [저장소의 논문 목록](../src/data/publications.ts)을 사용하고 관리자 쓰기는 비활성화됩니다. **true일 때 API/DB 오류가 발생하면 기존 논문으로 자동 복귀하지 않습니다.** 비공개 처리한 논문이 다시 공개되는 것을 막기 위해 오류·재시도를 표시합니다. true 사용 후 false로 되돌리면 저장소의 논문이 다시 표시될 수 있으므로 공개 여부를 확인한 뒤 전환합니다.
 
 ## 검증
 

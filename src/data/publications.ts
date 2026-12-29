@@ -45,6 +45,24 @@ export const researchPublications: ResearchPublication[] = [
   {
     year: 2026,
     title:
+      'Treatment-driven fixation of a non-catalogue ndh adaptive mutation during longitudinal Mycobacterium tuberculosis evolution in a patient with XDR-TB',
+    authors: 'Nuriya Sarsenbayeva, Jin-A Park, Jaewoo Moon, et al.',
+    mycodxAuthors: 'Jin-A Park · JeongA Kim · Sungweon Ryoo',
+    journal: 'Frontiers in Microbiology',
+    volume: '17',
+    article: '2034566',
+    description: {
+      ko: '광범위 약제내성 결핵(XDR-TB) 환자 한 명을 장기 추적해 2023년 WHO 변이 목록에 없는 ndh 유전자 변이가 치료 중 결핵균 집단에 고정되는 과정을 분석한 연구입니다.',
+      en: 'This study tracked how an ndh mutation absent from the 2023 WHO catalogue became fixed in the Mycobacterium tuberculosis population of one patient during treatment for extensively drug-resistant tuberculosis (XDR-TB).',
+      fr: 'Cette étude a suivi la fixation d’une mutation du gène ndh au sein de la population de Mycobacterium tuberculosis chez un patient traité pour une tuberculose ultrarésistante (XDR-TB). Cette mutation ne figure pas dans le catalogue 2023 de l’OMS.',
+      ja: '広範囲薬剤耐性結核（XDR-TB）の患者1名を長期にわたり追跡し、2023年版のWHO変異カタログに記載されていないndh遺伝子の変異が治療中に結核菌集団に固定される過程を分析した研究です。',
+    },
+    doi: '10.3389/fmicb.2026.2034566',
+    url: '/papers/treatment-driven-fixation-ndh-xdr-tb.pdf',
+  },
+  {
+    year: 2026,
+    title:
       'Evaluation of the GCdiaMTB/NTM real-time PCR kit according to the Korean in vitro diagnostic medical device approval standards',
     authors: 'Seo Yong Choe, Da-Gyum Lee, Jin-A Park, et al.',
     mycodxAuthors: 'Jin-A Park · JeongA Kim · Sungweon Ryoo',
