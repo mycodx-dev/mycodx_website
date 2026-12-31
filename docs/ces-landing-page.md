@@ -5,7 +5,7 @@
 - 개발: `npm run dev` → `http://localhost:5173/ces`
 - 배포 후 고정 QR 주소: `https://mycodx.com/ces`
 - `/ces/`, `/ces?utm_source=qr`도 지원하며 canonical 주소는 항상 `/ces`입니다.
-- 이번 작업은 코드 구현 및 로컬 검증입니다. 운영 배포는 수행하지 않았습니다.
+- GitHub의 `main` 브랜치에 반영하면 Vercel의 `mycodx-website` 프로젝트가 운영 배포를 시작합니다.
 
 ## 구조
 
@@ -39,6 +39,12 @@ public/ces/mycodx-ces-brochure.pdf
 `src`는 실제 파일의 공개 경로이고, `downloadName`은 방문자가 저장할 때 사용할 파일명입니다. 파일명을 버전별로 바꾸면 이전 파일의 브라우저 캐시도 피할 수 있습니다. 리플렛을 잠시 숨길 때는 `"brochure": null`로 지정합니다.
 
 `View Brochure`는 새 탭에서 브라우저 기본 PDF 뷰어를 사용합니다. 페이지에 큰 PDF를 삽입하지 않아 모바일에서 별도의 중첩 스크롤이 생기지 않습니다. `Download PDF`는 같은 출처의 파일에 `download` 속성을 사용합니다. iOS에서 PDF가 미리보기로 열리면 공유 메뉴의 파일 저장 기능을 사용할 수 있습니다.
+
+## 외부 카탈로그
+
+MycoDx 리플렛과 영상 아래에 GenesGen의 영문 카탈로그를 `External resource`로 구분해 표시합니다. `View Catalog`를 누르면 새 탭에서 PDF가 열립니다. 다운로드 버튼으로도 같은 원본을 저장할 수 있습니다.
+
+교체할 때는 `public/ces/`에 PDF와 표지 이미지를 넣고 `src/content/ces.json`의 `externalCatalog`에서 제목(`title`), PDF 경로(`src`), 표지 경로(`cover`), 저장 파일명(`downloadName`)을 갱신합니다. `externalCatalog`를 `null`로 설정하면 페이지에서 해당 영역을 숨깁니다. 파일 공개도 중단하려면 배포 대상에서 PDF와 표지를 함께 제거합니다.
 
 ## 홍보영상 등록·교체
 
@@ -102,7 +108,7 @@ public/ces/mycodx-ces-brochure.pdf
 - 2026-12-28 등록 영상: 배포용 빌드의 Chrome 1440·390px 화면에서 클릭 전 영상 GET 요청 없음, 클릭 후 Full HD 인라인 재생·오디오 디코딩·가로 넘침 없음 확인. 전체 파일 디코딩 검사 통과, 원본과 최적화본의 AAC 오디오 패킷 해시 일치, MP4 fast start 확인.
 - 결과·스크린샷: `output/ces-review/`.
 
-로컬 Chrome의 모바일 화면 모사를 사용했습니다. 실제 iOS Safari·Android 단말 및 운영 도메인의 배포 후 점검은 별도로 필요합니다. 특히 향후 등록하는 영상의 코덱·자막·용량은 실제 파일과 기기에서 확인해야 합니다.
+로컬 Chrome의 모바일 화면 모사를 사용했습니다. 배포 후에는 운영 도메인에서 PDF 열람과 다운로드를 확인합니다. 실제 iOS Safari·Android 단말에서는 영상의 코덱·자막·용량도 확인해야 합니다.
 
 ## 변경 파일 목록
 
@@ -122,6 +128,8 @@ public/ces/mycodx-ces-brochure.pdf
 | `vercel.json` | 고정 URL 제공 규칙 |
 | `public/sitemap.xml` | CES 주소 등록 |
 | `public/ces/mycodx-ces-brochure.pdf` | 제공된 리플렛 원본 |
+| `public/ces/genesgen-mini-catalog-2023-en.pdf` | GenesGen 영문 카탈로그 원본 10쪽, 약 2.2MB |
+| `public/ces/genesgen-catalog-cover.webp` | 카탈로그 첫 페이지로 만든 표지 미리보기 |
 | `public/ces/mycodx-product.mp4` | 제공된 홍보영상의 Full HD 웹용 최적화본, 원본 오디오 보존 |
 | `public/ces/video-poster.webp` | 영상에서 추출한 재생 전 미리보기 이미지 |
 | `public/ces/brochure-cover.webp` | 리플렛 표지 미리보기 |

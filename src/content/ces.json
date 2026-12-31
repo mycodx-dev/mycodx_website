@@ -10,5 +10,11 @@
   "video": {
     "src": "/ces/mycodx-product.mp4",
     "poster": "/ces/video-poster.webp"
+  },
+  "externalCatalog": {
+    "title": "GenesGen Product Mini Catalog",
+    "src": "/ces/genesgen-mini-catalog-2023-en.pdf",
+    "cover": "/ces/genesgen-catalog-cover.webp",
+    "downloadName": "GenesGen-Mini-Catalog-2023-EN.pdf"
   }
 }

@@ -102,6 +102,13 @@
 .ces-play--preview .ces-play__icon { width: 44px; height: 44px; flex-shrink: 0; border-color: #dce3eb; background: rgb(18 38 61 / 85%); }
 .ces-play--preview:hover .ces-play__icon { background: #35485e; }
 
+.ces-catalog { display: grid; grid-template-columns: 60px minmax(0, 1fr); gap: 16px; align-items: center; margin-top: 16px; padding: 18px; }
+.ces-page .ces-catalog h2 { margin-block: 4px; font-size: clamp(20px, 6.25vw, 22px); text-wrap: balance; }
+.ces-catalog__actions { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; min-height: 48px; }
+.ces-catalog__actions .ces-button { flex: 1; }
+.ces-catalog__actions .ces-text-link { min-width: 48px; justify-content: center; font-size: 13px; }
+.ces-catalog__actions a span { display: none; }
+
 .ces-connect { display: grid; margin-top: 30px; border-top: 1px solid #cfd4d9; }
 .ces-connect > section { min-width: 0; padding-block: 24px; }
 .ces-page .ces-connect h2 { margin-block: 10px 8px; font-size: 29px; line-height: 1.2; letter-spacing: -0.03em; }
@@ -118,6 +125,10 @@
 .ces-footer .ces-logo img { width: 108px; }
 .ces-footer__inner > span { order: 3; width: 100%; color: #606b7b; font-size: 11px; }
 .ces-footer .ces-text-link { color: #526073; font-size: 12px; }
+
+@media (min-width: 370px) {
+  .ces-catalog__actions a span { display: inline; }
+}
 
 @media (min-width: 440px) {
   .ces-container { width: min(100% - 56px, 1180px); }
@@ -142,10 +153,12 @@
   .ces-resources { grid-template-columns: 1fr 1fr; gap: 20px; }
   .ces-resource { padding: 24px; }
   .ces-brochure__body { grid-template-columns: 76px minmax(0, 1fr); gap: 18px; }
-  .ces-page .ces-resource h2 { font-size: 27px; }
   .ces-brochure__note { display: none; }
   .ces-brochure__actions { grid-template-columns: 1fr; }
   .ces-video-stage { min-height: 215px; }
+  .ces-catalog { grid-template-columns: 68px minmax(0, 1fr) auto; gap: 20px; margin-top: 20px; }
+  .ces-catalog__actions { grid-column: auto; gap: 24px; }
+  .ces-catalog__actions .ces-button { flex: none; padding-inline: 20px; }
   .ces-connect { grid-template-columns: 1fr 1fr; margin-top: 36px; margin-bottom: 30px; }
   .ces-connect > section { margin-top: 28px; padding-block: 0; }
   .ces-company { padding-right: 26px; }
@@ -169,6 +182,7 @@
   .ces-page .ces-resource h2 { font-size: 33px; }
   .ces-resource p { font-size: 14px; }
   .ces-brochure__actions { grid-template-columns: 1fr 1fr; }
+  .ces-page .ces-catalog h2 { font-size: 27px; }
   .ces-connect { margin-top: 40px; margin-bottom: 36px; }
   .ces-connect > section { margin-top: 30px; }
   .ces-page .ces-contact__email { font-size: 24px; }

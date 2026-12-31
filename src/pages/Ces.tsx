@@ -8,6 +8,7 @@ import '../styles/ces.css'
 
 const brochure = content.brochure as CesMediaFile | null
 const video = content.video as CesMediaFile | null
+const catalog = content.externalCatalog as (CesMediaFile & { title: string; cover: string }) | null
 const email = english.footer.email
 const phone = english.footer.phone
 
@@ -67,9 +68,51 @@ export function ProductVideo({ file }: { file: CesMediaFile | null }) {
   )
 }
 
+function useCesPdf(file: CesMediaFile | null) {
+  const { status, retry } = useCesMedia(file?.src, 'brochure')
+  const size = status.state === 'available' && status.bytes ? ` · ${(status.bytes / 1000000).toFixed(1)} MB` : ''
+  return { status, retry, format: `PDF · English${size}` }
+}
+
+function ExternalCatalog() {
+  const { status, retry, format } = useCesPdf(catalog)
+  if (!catalog || status.state === 'missing') return null
+
+  return (
+    <section className="ces-resource ces-catalog" aria-labelledby="ces-catalog-title">
+      <div className="ces-brochure__cover">
+        <img src={catalog.cover} width="216" height="304" alt="" loading="lazy" decoding="async" />
+      </div>
+      <div>
+        <span className="ces-eyebrow">External resource</span>
+        <h2 id="ces-catalog-title">{catalog.title}</h2>
+        <span className="ces-resource__format">{format}</span>
+      </div>
+      {status.state === 'available' ? (
+        <div className="ces-catalog__actions">
+          <a className="ces-button ces-button--secondary" href={catalog.src} target="_blank" rel="noopener noreferrer"
+            aria-label={`View Catalog – ${catalog.title} (opens in a new tab)`}>
+            View Catalog <Icon name="arrow" />
+          </a>
+          <a className="ces-text-link" href={catalog.src} download={catalog.downloadName}
+            aria-label={`Download PDF – ${catalog.title}`}>
+            <span>Download PDF</span> <Icon name="download" />
+          </a>
+        </div>
+      ) : (
+        <div className="ces-catalog__actions" role="status">
+          {status.state === 'checking' ? <p>Checking catalog availability…</p> : <>
+            <p>Unable to load the catalog.</p>
+            <button type="button" className="ces-text-link" onClick={retry}>Try again <Icon name="arrow" /></button>
+          </>}
+        </div>
+      )}
+    </section>
+  )
+}
+
 export default function Ces() {
-  const { status, retry } = useCesMedia(brochure?.src, 'brochure')
-  const brochureSize = status.state === 'available' && status.bytes ? `${(status.bytes / 1000000).toFixed(1)} MB` : null
+  const { status, retry, format } = useCesPdf(brochure)
 
   return (
     <div className="ces-page" lang="en">
@@ -106,7 +149,7 @@ export default function Ces() {
           <div className="ces-section-heading" id="ces-resources"><h2>Your MycoDx resources</h2><p>Explore here. Take it with you.</p></div>
           <div className="ces-resources">
             <section className="ces-resource ces-resource--brochure" aria-labelledby="ces-brochure-title">
-              <div className="ces-resource__heading"><span className="ces-eyebrow">01 / Read & keep</span><span className="ces-resource__format">PDF · English{brochureSize && ` · ${brochureSize}`}</span></div>
+              <div className="ces-resource__heading"><span className="ces-eyebrow">01 / Read & keep</span><span className="ces-resource__format">{format}</span></div>
               <div className="ces-brochure__body">
                 <div className="ces-brochure__cover" aria-hidden="true"><img src="/ces/brochure-cover.webp" width="240" height="509" alt="" loading="lazy" decoding="async" /></div>
                 <div className="ces-brochure__copy"><Icon name="document" /><h2 id="ces-brochure-title">Product Brochure</h2><p>Get to know our integrated platform, from culture plates to automated workflows and AI-assisted analysis.</p><span className="ces-brochure__note">The MycoDx CES brochure, in your pocket.</span></div>
@@ -124,6 +167,8 @@ export default function Ces() {
             </section>
             <ProductVideo file={video} />
           </div>
+
+          <ExternalCatalog />
 
           <div className="ces-connect">
             <section aria-labelledby="ces-company-title" className="ces-company">
